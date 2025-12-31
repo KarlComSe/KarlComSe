@@ -1,11 +1,9 @@
-## Hi there 👋
+## Hey! I'm Karl.
 
-- 🔭 I’m currently working on an app that will be ready "next month" and will revolutionize... something. Stay tuned!
-- 💬 Ask me about:
+- Expert level:
   - Digging into rabbit holes
   - Over-engineering solutions
-  - Researching the "best" technology stack
-  - "Almost finishing" and how to never quite get to the "ship the MVP"
+  - "Almost finishing"
 
 ✨ _💃🌶️ 🏊‍♂️🚴‍♂️🏃‍♂️🌱🌍_ ✨
 

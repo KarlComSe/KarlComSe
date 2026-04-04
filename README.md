@@ -4,6 +4,8 @@
   - Digging into rabbit holes
   - Over-engineering solutions
   - "Almost finishing"
+- Intermediate level:
+  - prompt-and-pray
 
 ✨ _💃🌶️ 🏊‍♂️🚴‍♂️🏃‍♂️🌱🌍_ ✨
 
